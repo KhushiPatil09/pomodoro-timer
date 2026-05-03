@@ -1,70 +1,85 @@
-# Getting Started with Create React App
+# 🍅 ZenPomodoro
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A clean and minimal Pomodoro timer web app built using **React.js** to boost productivity and manage focus sessions.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🔍 Features
 
-### `npm start`
+- ⏱️ Three timer modes — Focus (25 min), Short Break (5 min), Long Break (15 min)
+- 📊 Visual progress bar that updates in real time
+- 🔁 Auto-switches to break mode after each session
+- 🍅 Round counter to track completed Pomodoro sessions
+- 🎨 Clean, minimal UI with a warm color theme
+- 📱 Responsive design — works on mobile and desktop
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Built With
 
-### `npm test`
+| Technology | Purpose |
+|------------|---------|
+| ⚛️ React.js | Frontend framework |
+| 🟨 JavaScript (ES6+) | App logic and state management |
+| 🎨 HTML5 & CSS3 | Structure and styling |
+| 🚀 GitHub Pages | Live deployment |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🚀 Live Demo
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+👉 [https://khushipatil09.github.io/pomodoro-timer](https://khushipatil09.github.io/pomodoro-timer)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🧱 Screenshots
 
-### `npm run eject`
+*Add screenshots of your app here — optional but helpful!*
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 📦 Installation
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/KhushiPatil09/pomodoro-timer.git
+   cd pomodoro-timer
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-## Learn More
+3. **Run the app**
+   ```bash
+   npm start
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. **Visit the browser**
+   ```
+   http://localhost:3000
+   ```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 📁 Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```
+📦 pomodoro-timer
+ ┣ 📂 public
+ ┃ ┣ 📜 index.html
+ ┃ ┗ 🖼️ favicon.ico
+ ┣ 📂 src
+ ┃ ┣ 📜 App.js
+ ┃ ┣ 📜 PomodoroTimer.jsx
+ ┃ ┗ 📜 index.js
+ ┣ 📜 package.json
+ ┗ 📜 README.md
+```
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 👩‍💻 Author
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Khushi Patil** — [GitHub](https://github.com/KhushiPatil09)
